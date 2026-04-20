@@ -1,0 +1,51 @@
+body {
+    background-color: gainsboro;
+    color: #5e493a;
+}
+
+.inf-status {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #5e493a;
+    margin: 1rem 0 1rem 0;
+}
+
+.inf-total {
+    line-height: 50px;
+    padding-right: 5px;
+    font-weight: bold;
+}
+
+.back-danger {
+    background-color: brown;
+    color: white;
+}
+
+.back-primary {
+    background-color: #2065C7;
+    color: white;
+}
+
+@media screen and (max-width: 900px) {
+    table {
+        font-size: 0.8em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    table {
+        font-size: 0.7em;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    table {
+        font-size: 0.5em;
+    }
+}
+
+/* .chart-container {
+    width: 400px;
+    height: 400px;
+    margin: auto;
+  } */

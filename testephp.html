@@ -1,0 +1,20 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+
+<head>
+<!-- <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> -->
+<title>Criando PDF</title>
+</head>
+<body>
+	<?php echo "<br>Estou aqui sim senhor<br>" ?>
+
+<?php echo "require('fpdf.php');?>" 
+
+<?php echo "$pdf = new FPDF();" ?>
+<?php echo $pdf->AddPage(); ?>
+<?php echo "$pdf->SetFont('Arial','B',16);" ?>
+<?php echo "$pdf->Cell(40,10,'TESTANDO PHP DENTRO DO HTML');" ?>
+<?php echo "$pdf->Output();" ?>
+</body>
+</html>
